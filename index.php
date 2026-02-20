@@ -215,5 +215,354 @@
 </section>
 
 
+<!-- WHY CHOOSE DABSS -->
+<section class="why-choose py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">Why Choose DABSS?</h2>
+      <p class="lead why-subtitle">
+        Excellence in Education. Discipline in Character. Leadership for Tomorrow.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Academic Excellence -->
+      <div class="col-md-6 col-lg-4">
+        <div class="why-card h-100">
+          <div class="why-icon">📚</div>
+          <h5>Academic Excellence</h5>
+          <p>
+            We maintain high academic standards that prepare students
+            for future educational and professional success.
+          </p>
+        </div>
+      </div>
+
+      <!-- Discipline -->
+      <div class="col-md-6 col-lg-4">
+        <div class="why-card h-100">
+          <div class="why-icon">⚖</div>
+          <h5>Discipline & Integrity</h5>
+          <p>
+            We instill strong moral values, responsibility,
+            and leadership qualities in every learner.
+          </p>
+        </div>
+      </div>
+
+      <!-- Holistic Development -->
+      <div class="col-md-6 col-lg-4">
+        <div class="why-card h-100">
+          <div class="why-icon">🌱</div>
+          <h5>Holistic Development</h5>
+          <p>
+            We focus on intellectual, emotional, and social growth
+            to ensure balanced development.
+          </p>
+        </div>
+      </div>
+
+      <!-- Qualified Teachers -->
+      <div class="col-md-6 col-lg-6">
+        <div class="why-card h-100">
+          <div class="why-icon">👩‍🏫</div>
+          <h5>Qualified & Dedicated Teachers</h5>
+          <p>
+            Our experienced educators are committed to nurturing
+            each student's full potential.
+          </p>
+        </div>
+      </div>
+
+      <!-- Safe Environment -->
+      <div class="col-md-6 col-lg-6">
+        <div class="why-card h-100">
+          <div class="why-icon">🏫</div>
+          <h5>Safe & Supportive Environment</h5>
+          <p>
+            We provide a secure and inclusive atmosphere
+            where students can thrive confidently.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CORE VALUES SECTION -->
+<section class="core-values py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">Our Core Values</h2>
+      <p class="lead values-subtitle">
+        The Principles That Define Who We Are
+      </p>
+    </div>
+
+    <div class="row g-4 text-center">
+
+      <!-- Faith -->
+      <div class="col-md-6 col-lg-4 col-xl">
+        <div class="value-card h-100">
+          <div class="value-icon">✝</div>
+          <h5>Faith in God</h5>
+          <p>We uphold Christian principles as the foundation of our teaching and character development.</p>
+        </div>
+      </div>
+
+      <!-- Excellence -->
+      <div class="col-md-6 col-lg-4 col-xl">
+        <div class="value-card h-100">
+          <div class="value-icon">🎓</div>
+          <h5>Academic Excellence</h5>
+          <p>We strive for high academic standards and continuous improvement in learning.</p>
+        </div>
+      </div>
+
+      <!-- Integrity -->
+      <div class="col-md-6 col-lg-4 col-xl">
+        <div class="value-card h-100">
+          <div class="value-icon">⚖</div>
+          <h5>Integrity & Discipline</h5>
+          <p>We promote honesty, accountability, and self-discipline in all areas of life.</p>
+        </div>
+      </div>
+
+      <!-- Love -->
+      <div class="col-md-6 col-lg-6 col-xl">
+        <div class="value-card h-100">
+          <div class="value-icon">❤</div>
+          <h5>Love & Respect</h5>
+          <p>We cultivate compassion, respect, and dignity for every individual.</p>
+        </div>
+      </div>
+
+      <!-- Service -->
+      <div class="col-md-12 col-lg-6 col-xl">
+        <div class="value-card h-100">
+          <div class="value-icon">🤝</div>
+          <h5>Service</h5>
+          <p>We encourage serving others and contributing positively to society.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- PHILOSOPHY SECTION -->
+<section class="philosophy-section py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">Our Educational Philosophy</h2>
+      <p class="lead philosophy-subtitle">
+        Christ-Centered. Holistic. Transformational.
+      </p>
+    </div>
+
+    <div class="row align-items-center">
+
+      <div class="col-lg-6 mb-4">
+        <p>
+          Daniel Alex Bindah School System (DABSS) provides a distinctive
+          educational experience focused on the total development of every learner.
+          Our approach emphasizes intellectual growth, moral integrity,
+          spiritual awareness, and social responsibility.
+        </p>
+
+        <p>
+          We are committed to delivering quality instruction that empowers
+          students to think critically, act responsibly, and achieve their
+          highest potential.
+        </p>
+
+        <p>
+          Guided by Christian principles, we believe education should reflect
+          faith, character, and service — shaping not only successful students,
+          but responsible citizens.
+        </p>
+      </div>
+
+      <div class="col-lg-6">
+        <p>
+          Our philosophy recognizes that true education extends beyond the
+          classroom. It nurtures balanced growth spiritually, intellectually,
+          emotionally, and socially.
+        </p>
+
+        <p>
+          Through strong collaboration among families, educators, and the
+          community, we cultivate an environment that supports lifelong learning
+          and meaningful contribution to society.
+        </p>
+
+        <p>
+          At DABSS, education is not only preparation for exams —
+          it is preparation for life.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- PHOTO GALLERY PREVIEW -->
+<section class="gallery-section py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">School Life at DABSS</h2>
+      <p class="lead gallery-subtitle">
+        A Glimpse into Our Learning Environment
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4 col-6">
+        <div class="gallery-item">
+          <img src="/DASS/assets/images/slide1.png" 
+               class="img-fluid gallery-img" alt="School Activity">
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6">
+        <div class="gallery-item">
+          <img src="/DASS/assets/images/slide2.jpeg" 
+               class="img-fluid gallery-img" alt="Classroom">
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6">
+        <div class="gallery-item">
+          <img src="/DASS/assets/images/slide3.jpeg" 
+               class="img-fluid gallery-img" alt="Students">
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6">
+        <div class="gallery-item">
+          <img src="/DASS/assets/images/slide4.jpeg" 
+               class="img-fluid gallery-img" alt="School Event">
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6">
+        <div class="gallery-item">
+          <img src="/DASS/assets/images/slide5.jpeg" 
+               class="img-fluid gallery-img" alt="Learning">
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6">
+        <div class="gallery-item">
+          <img src="/DASS/assets/images/slide2.jpeg" 
+               class="img-fluid gallery-img" alt="Campus">
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="gallery.php" class="btn btn-gold px-4">
+        View Full Gallery
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section py-5 text-white">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title text-light">What Parents Say</h2>
+      <p class="opacity-75">
+        Voices from the DABSS Community
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="testimonial-card h-100">
+          <div class="quote-icon">“</div>
+          <p>
+            DABSS has positively transformed my child academically and morally.
+            The discipline and leadership training are exceptional.
+          </p>
+          <h6 class="mt-3">— Parent</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-card h-100">
+          <div class="quote-icon">“</div>
+          <p>
+            The teachers are highly dedicated and genuinely care about each student’s
+            growth and success.
+          </p>
+          <h6 class="mt-3">— Parent</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-card h-100">
+          <div class="quote-icon">“</div>
+          <p>
+            DABSS provides a safe, supportive, and structured environment
+            where children thrive confidently.
+          </p>
+          <h6 class="mt-3">— Parent</h6>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Floating Contact Button -->
+<div class="contact-float">
+
+  <div class="contact-options" id="contactOptions">
+    
+    <a href="tel:+231886126154" class="contact-item">
+      <i class="bi bi-telephone-fill"></i>
+      <span>Call</span>
+    </a>
+
+    <a href="mailto:info@dabss.org" class="contact-item">
+      <i class="bi bi-envelope-fill"></i>
+      <span>Email</span>
+    </a>
+
+    <a href="https://wa.me/231888284875?text=Hello%20DABSS,%20I%20would%20like%20more%20information%20about%20admission." 
+       target="_blank" 
+       class="contact-item whatsapp">
+      <i class="bi bi-whatsapp"></i>
+      <span>WhatsApp</span>
+    </a>
+
+  </div>
+
+  <button class="contact-toggle" onclick="toggleContact()">
+    <i class="bi bi-chat-dots-fill"></i>
+  </button>
+
+</div>
+
+
+
 
 <?php include('includes/footer.php'); ?>

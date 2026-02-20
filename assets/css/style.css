@@ -173,6 +173,8 @@ body {
     background: #D4AF37;
     display: block;
     margin-top: 8px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .proprietor-title {
@@ -225,4 +227,225 @@ body {
 .stat-card p {
     margin: 0;
     font-weight: 500;
+}
+
+.why-choose {
+    background: #f8f9fa;
+}
+
+.why-subtitle {
+    color: #666;
+}
+
+.why-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    text-align: center;
+    border-top: 4px solid #7B1E1E;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.why-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #D4AF37;
+}
+
+.why-card h5 {
+    color: #7B1E1E;
+    font-weight: 600;
+}
+
+.why-card p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.core-values {
+    background: #ffffff;
+}
+
+.values-subtitle {
+    color: #666;
+}
+
+.value-card {
+    background: #f9f9f9;
+    padding: 35px 25px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    border-bottom: 4px solid #D4AF37;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.value-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    background: #ffffff;
+}
+
+.value-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #7B1E1E;
+}
+
+.value-card h5 {
+    font-weight: 600;
+    color: #7B1E1E;
+}
+
+.value-card p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.philosophy-section {
+    background: linear-gradient(to right, #f8f9fa, #ffffff);
+}
+
+.philosophy-subtitle {
+    color: #D4AF37;
+    font-weight: 500;
+}
+
+.philosophy-section p {
+    color: #444;
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.philosophy-section .section-title {
+    color: #7B1E1E;
+}
+
+.gallery-section {
+    background: #f8f9fa;
+}
+
+.gallery-subtitle {
+    color: #666;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.gallery-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.gallery-item:hover .gallery-img {
+    transform: scale(1.08);
+}
+
+/* Mobile adjustment */
+@media (max-width: 768px) {
+    .gallery-img {
+        height: 180px;
+    }
+}
+
+
+.testimonials-section {
+    background: linear-gradient(rgba(123,30,30,0.95), rgba(123,30,30,0.95)),
+                url('../images/slide2.jpg') center/cover no-repeat;
+}
+
+.testimonial-card {
+    background: #ffffff;
+    color: #444;
+    padding: 30px;
+    border-radius: 12px;
+    position: relative;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+}
+
+.quote-icon {
+    font-size: 50px;
+    color: #D4AF37;
+    line-height: 1;
+}
+
+.testimonial-card h6 {
+    color: #7B1E1E;
+    font-weight: 600;
+}
+
+
+.contact-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+}
+
+.contact-toggle {
+    background: #7B1E1E;
+    color: #fff;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 22px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-toggle:hover {
+    background: #D4AF37;
+    color: #000;
+}
+
+.contact-options {
+    display: none;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.contact-options.show {
+    display: flex;
+}
+
+.contact-item {
+    background: #ffffff;
+    color: #7B1E1E;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 30px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+.contact-item:hover {
+    transform: translateX(-5px);
+}
+
+.contact-item.whatsapp {
+    background: #25D366;
+    color: #fff;
 }

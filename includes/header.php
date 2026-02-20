@@ -8,6 +8,7 @@
     <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="/DASS/assets/css/style.css">
 </head>
@@ -16,8 +17,8 @@
 <!-- Top Bar -->
 <div class="top-bar text-white py-2">
     <div class="container d-flex justify-content-between">
-        <span>📍 120 Camp Johnson Road, Monrovia, Liberia</span>
-        <span>📞 077741086 / 0886687570</span>
+        <span>120 Camp Johnson Road</span>
+        <span>077741086 / 0886687570</span>
     </div>
 </div>
 

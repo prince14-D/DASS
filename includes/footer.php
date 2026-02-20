@@ -60,6 +60,51 @@ const x = setInterval(function() {
 }, 1000);
 </script>
 
+<script>
+const counters = document.querySelectorAll('.counter');
+const speed = 100;
+
+counters.forEach(counter => {
+    const updateCount = () => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText;
+
+        const increment = target / speed;
+
+        if (count < target) {
+            counter.innerText = Math.ceil(count + increment);
+            setTimeout(updateCount, 20);
+        } else {
+            counter.innerText = target + "+";
+        }
+    };
+
+    updateCount();
+});
+</script>
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function toggleContact() {
+    const contactOptions = document.getElementById('contactOptions');
+    if (contactOptions) {
+        contactOptions.classList.toggle('show');
+    }
+}
+
+// Close contact options when clicking outside
+document.addEventListener('click', function(event) {
+    const contactFloat = document.querySelector('.contact-float');
+    const contactOptions = document.getElementById('contactOptions');
+    
+    if (contactFloat && !contactFloat.contains(event.target)) {
+        if (contactOptions && contactOptions.classList.contains('show')) {
+            contactOptions.classList.remove('show');
+        }
+    }
+});
+</script>
+
 </body>
 </html>
