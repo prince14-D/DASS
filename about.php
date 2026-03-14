@@ -34,6 +34,27 @@
       </div>
 
     </div>
+
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <div class="quick-card text-center h-100">
+          <h5>Founded</h5>
+          <p class="mb-0">Serving learners since 2015 with consistent growth.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="quick-card text-center h-100">
+          <h5>Learning Style</h5>
+          <p class="mb-0">Balanced academics, discipline, and leadership training.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="quick-card text-center h-100">
+          <h5>Student Focus</h5>
+          <p class="mb-0">Practical knowledge that prepares students for life.</p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -117,7 +138,7 @@
 </section>
 
 <!-- BOARD MEMBERS -->
-<section class="board-section py-5">
+<section class="board-section py-5 section-break">
   <div class="container">
 
     <div class="text-center mb-5" data-aos="fade-up">
@@ -134,8 +155,10 @@
         <div class="board-card text-center">
           <img src="assets/images/properitor.jpeg" 
                class="img-fluid board-img mb-3" alt="">
+          <span class="profile-tag">Leadership</span>
           <h6>Mr. John Doe</h6>
           <p class="text-muted small">Board Chairman</p>
+          <p class="small mb-0">Provides strategic direction and governance oversight.</p>
         </div>
       </div>
 
@@ -144,8 +167,10 @@
         <div class="board-card text-center">
           <img src="assets/images/properitor.jpeg" 
                class="img-fluid board-img mb-3" alt="">
+          <span class="profile-tag">Governance</span>
           <h6>Mrs. Sarah Doe</h6>
           <p class="text-muted small">Vice Chairperson</p>
+          <p class="small mb-0">Supports policy planning and institutional leadership.</p>
         </div>
       </div>
 
@@ -154,8 +179,10 @@
         <div class="board-card text-center">
           <img src="assets/images/properitor.jpeg" 
                class="img-fluid board-img mb-3" alt="">
+          <span class="profile-tag">Operations</span>
           <h6>Mr. Michael Smith</h6>
           <p class="text-muted small">Secretary</p>
+          <p class="small mb-0">Coordinates records, documentation, and meetings.</p>
         </div>
       </div>
 
@@ -164,8 +191,10 @@
         <div class="board-card text-center">
           <img src="assets/images/properitor.jpeg" 
                class="img-fluid board-img mb-3" alt="">
+          <span class="profile-tag">Finance</span>
           <h6>Mrs. Grace Johnson</h6>
           <p class="text-muted small">Treasurer</p>
+          <p class="small mb-0">Oversees financial stewardship and accountability.</p>
         </div>
       </div>
 

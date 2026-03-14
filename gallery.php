@@ -12,6 +12,27 @@
 <section class="gallery-page py-5">
   <div class="container">
 
+    <div class="row g-3 mb-4 text-center">
+      <div class="col-md-4">
+        <div class="gallery-stat">
+          <strong>50+</strong>
+          <h5 class="mb-0">School Moments</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="gallery-stat">
+          <strong>12</strong>
+          <h5 class="mb-0">Major Events</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="gallery-stat">
+          <strong>100%</strong>
+          <h5 class="mb-0">School Spirit</h5>
+        </div>
+      </div>
+    </div>
+
     <!-- FILTER BUTTONS -->
     <div class="text-center mb-5">
       <button class="btn btn-outline-danger filter-btn active" data-filter="all">All</button>
@@ -26,21 +47,39 @@
       <!-- EVENT -->
       <div class="col-md-4 col-6 gallery-item" data-category="events">
         <div class="gallery-box">
-          <img src="assets/images/slide4.jpeg" class="img-fluid">
+          <img src="assets/images/slide4.jpeg" class="img-fluid" alt="Students at a school event">
         </div>
       </div>
 
       <!-- CLASSROOM -->
       <div class="col-md-4 col-6 gallery-item" data-category="classroom">
         <div class="gallery-box">
-          <img src="assets/images/slide3.jpeg" class="img-fluid">
+          <img src="assets/images/slide3.jpeg" class="img-fluid" alt="Classroom learning session">
         </div>
       </div>
 
       <!-- SPORTS -->
       <div class="col-md-4 col-6 gallery-item" data-category="sports">
         <div class="gallery-box">
-          <img src="assets/images/slide2.jpeg" class="img-fluid">
+          <img src="assets/images/slide2.jpeg" class="img-fluid" alt="Sports activity at DABSS">
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6 gallery-item" data-category="events">
+        <div class="gallery-box">
+          <img src="assets/images/slide5.jpeg" class="img-fluid" alt="School cultural event">
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6 gallery-item" data-category="classroom">
+        <div class="gallery-box">
+          <img src="assets/images/slide1.png" class="img-fluid" alt="Students engaged in classwork">
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6 gallery-item" data-category="sports">
+        <div class="gallery-box">
+          <img src="assets/images/logo.png" class="img-fluid" alt="DABSS school emblem">
         </div>
       </div>
 

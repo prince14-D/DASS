@@ -57,6 +57,27 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <section class="py-5">
   <div class="container">
 
+    <div class="row g-4 mb-4">
+      <div class="col-md-4">
+        <div class="quick-card text-center h-100">
+          <h5>Step 1</h5>
+          <p class="mb-0">Fill in student and guardian information accurately.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="quick-card text-center h-100">
+          <h5>Step 2</h5>
+          <p class="mb-0">Submit the form to begin our review process.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="quick-card text-center h-100">
+          <h5>Step 3</h5>
+          <p class="mb-0">Our team will contact you with next instructions.</p>
+        </div>
+      </div>
+    </div>
+
     <div class="row justify-content-center">
       <div class="col-lg-8">
 
@@ -68,7 +89,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           <div class="alert alert-danger"><?php echo $error; ?></div>
         <?php endif; ?>
 
-        <form method="POST" class="admission-form p-4 shadow rounded bg-light">
+        <form method="POST" class="admission-form form-shell p-4 shadow rounded bg-light">
 
           <h4 class="mb-4 text-center">Student Information</h4>
 

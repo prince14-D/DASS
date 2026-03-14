@@ -51,22 +51,39 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
       <!-- CONTACT INFO -->
       <div class="col-lg-5">
-        <h3 class="section-title mb-4">Get In Touch</h3>
+        <div class="info-card h-100">
+          <h3 class="section-title mb-4">Get In Touch</h3>
 
-        <p><strong>Address:</strong><br> Gbarnga, Bong County, Liberia</p>
-        <p><strong>Phone:</strong><br> +231 886 126 154</p>
-        <p><strong>Email:</strong><br> info@dabss.org</p>
-        <p><strong>Office Hours:</strong><br> Mon – Fri: 8:00 AM – 4:00 PM</p>
+          <p><strong>Address:</strong><br> Gbarnga, Bong County, Liberia</p>
+          <p><strong>Phone:</strong><br> +231 886 126 154</p>
+          <p><strong>Email:</strong><br> info@dabss.org</p>
+          <p><strong>Office Hours:</strong><br> Mon - Fri: 8:00 AM - 4:00 PM</p>
 
-        <!-- Google Map -->
-        <div class="mt-4">
-          <iframe 
-            src="https://www.google.com/maps?q=Gbarnga,Bong%20County, Liberia&output=embed"
-            width="100%" 
-            height="250" 
-            style="border:0;" 
-            allowfullscreen="">
-          </iframe>
+          <div class="row g-3 mt-1">
+            <div class="col-6">
+              <div class="quick-card text-center py-3">
+                <h5 class="mb-1">Fast Response</h5>
+                <p class="mb-0 small">We reply within business hours.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="quick-card text-center py-3">
+                <h5 class="mb-1">Friendly Team</h5>
+                <p class="mb-0 small">Admissions support available daily.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Map -->
+          <div class="mt-4">
+            <iframe 
+              src="https://www.google.com/maps?q=Gbarnga,Bong%20County, Liberia&output=embed"
+              width="100%" 
+              height="250" 
+              style="border:0; border-radius:12px;" 
+              allowfullscreen="">
+            </iframe>
+          </div>
         </div>
       </div>
 
@@ -81,7 +98,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           <div class="alert alert-danger"><?php echo $error; ?></div>
         <?php endif; ?>
 
-        <form method="POST" class="contact-form p-4 shadow rounded bg-light">
+        <form method="POST" class="contact-form form-shell p-4 shadow rounded bg-light">
 
           <div class="row g-3">
 

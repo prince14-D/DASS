@@ -17,7 +17,7 @@
             <div class="carousel-item active">
                 <div class="overlay"></div>
                 <img src="/DASS/assets/images/logo.png" class="d-block w-100 slider-img" alt="Slide 1">
-                <div class="carousel-caption">
+                <div class="carousel-caption" data-aos="fade-up">
                     <h1 class="fw-bold">Welcome to DABSS</h1>
                     <p>Application of Knowledge is Power</p>
                     <a href="admission.php" class="btn btn-gold mt-2">Apply Now</a>
@@ -28,7 +28,7 @@
             <div class="carousel-item">
                 <div class="overlay"></div>
                 <img src="/DASS/assets/images/slide2.jpeg" class="d-block w-100 slider-img" alt="Slide 2">
-                <div class="carousel-caption">
+                <div class="carousel-caption" data-aos="fade-up">
                     <h1 class="fw-bold">Quality Education</h1>
                     <p>Building Future Leaders</p>
                     <a href="about.php" class="btn btn-gold mt-2">Learn More</a>
@@ -39,7 +39,7 @@
             <div class="carousel-item">
                 <div class="overlay"></div>
                 <img src="/DASS/assets/images/slide3.jpeg" class="d-block w-100 slider-img" alt="Slide 3">
-                <div class="carousel-caption">
+                <div class="carousel-caption" data-aos="fade-up">
                     <h1 class="fw-bold">Enroll Today</h1>
                     <p>Academic Year 2025–2026</p>
                     <a href="contact.php" class="btn btn-gold mt-2">Contact Us</a>
@@ -65,7 +65,7 @@
   <div class="container">
     <div class="row align-items-center text-center text-md-start">
 
-      <div class="col-md-8">
+      <div class="col-md-8" data-aos="fade-right">
         <h2 class="cta-title fw-bold">
           Admissions Now Open at DABSS
         </h2>
@@ -102,7 +102,7 @@
 
       </div>
 
-      <div class="col-md-4 text-center mt-4 mt-md-0">
+      <div class="col-md-4 text-center mt-4 mt-md-0" data-aos="fade-left">
         <a href="admission.php" class="btn btn-gold btn-lg mb-3 w-100">
           Apply for Admission
         </a>
@@ -216,7 +216,7 @@
 
 
 <!-- WHY CHOOSE DABSS -->
-<section class="why-choose py-5">
+<section class="why-choose py-5 section-break">
   <div class="container">
 
     <div class="text-center mb-5">
@@ -231,7 +231,7 @@
       <!-- Academic Excellence -->
       <div class="col-md-6 col-lg-4">
         <div class="why-card h-100">
-          <div class="why-icon">📚</div>
+          <div class="icon-badge"><i class="bi bi-book-half"></i></div>
           <h5>Academic Excellence</h5>
           <p>
             We maintain high academic standards that prepare students
@@ -243,7 +243,7 @@
       <!-- Discipline -->
       <div class="col-md-6 col-lg-4">
         <div class="why-card h-100">
-          <div class="why-icon">⚖</div>
+          <div class="icon-badge"><i class="bi bi-shield-check"></i></div>
           <h5>Discipline & Integrity</h5>
           <p>
             We instill strong moral values, responsibility,
@@ -255,7 +255,7 @@
       <!-- Holistic Development -->
       <div class="col-md-6 col-lg-4">
         <div class="why-card h-100">
-          <div class="why-icon">🌱</div>
+          <div class="icon-badge"><i class="bi bi-tree"></i></div>
           <h5>Holistic Development</h5>
           <p>
             We focus on intellectual, emotional, and social growth
@@ -267,7 +267,7 @@
       <!-- Qualified Teachers -->
       <div class="col-md-6 col-lg-6">
         <div class="why-card h-100">
-          <div class="why-icon">👩‍🏫</div>
+          <div class="icon-badge"><i class="bi bi-person-workspace"></i></div>
           <h5>Qualified & Dedicated Teachers</h5>
           <p>
             Our experienced educators are committed to nurturing
@@ -279,7 +279,7 @@
       <!-- Safe Environment -->
       <div class="col-md-6 col-lg-6">
         <div class="why-card h-100">
-          <div class="why-icon">🏫</div>
+          <div class="icon-badge"><i class="bi bi-building"></i></div>
           <h5>Safe & Supportive Environment</h5>
           <p>
             We provide a secure and inclusive atmosphere
@@ -294,7 +294,7 @@
 </section>
 
 <!-- CORE VALUES SECTION -->
-<section class="core-values py-5">
+<section class="core-values py-5 section-break">
   <div class="container">
 
     <div class="text-center mb-5">
@@ -309,7 +309,7 @@
       <!-- Faith -->
       <div class="col-md-6 col-lg-4 col-xl">
         <div class="value-card h-100">
-          <div class="value-icon">✝</div>
+          <div class="icon-badge"><i class="bi bi-stars"></i></div>
           <h5>Faith in God</h5>
           <p>We uphold Christian principles as the foundation of our teaching and character development.</p>
         </div>
@@ -318,7 +318,7 @@
       <!-- Excellence -->
       <div class="col-md-6 col-lg-4 col-xl">
         <div class="value-card h-100">
-          <div class="value-icon">🎓</div>
+          <div class="icon-badge"><i class="bi bi-mortarboard"></i></div>
           <h5>Academic Excellence</h5>
           <p>We strive for high academic standards and continuous improvement in learning.</p>
         </div>
@@ -327,7 +327,7 @@
       <!-- Integrity -->
       <div class="col-md-6 col-lg-4 col-xl">
         <div class="value-card h-100">
-          <div class="value-icon">⚖</div>
+          <div class="icon-badge"><i class="bi bi-check2-square"></i></div>
           <h5>Integrity & Discipline</h5>
           <p>We promote honesty, accountability, and self-discipline in all areas of life.</p>
         </div>
@@ -336,7 +336,7 @@
       <!-- Love -->
       <div class="col-md-6 col-lg-6 col-xl">
         <div class="value-card h-100">
-          <div class="value-icon">❤</div>
+          <div class="icon-badge"><i class="bi bi-heart"></i></div>
           <h5>Love & Respect</h5>
           <p>We cultivate compassion, respect, and dignity for every individual.</p>
         </div>
@@ -345,7 +345,7 @@
       <!-- Service -->
       <div class="col-md-12 col-lg-6 col-xl">
         <div class="value-card h-100">
-          <div class="value-icon">🤝</div>
+          <div class="icon-badge"><i class="bi bi-people"></i></div>
           <h5>Service</h5>
           <p>We encourage serving others and contributing positively to society.</p>
         </div>

@@ -21,27 +21,30 @@
 </section>
 
 <!-- ================= LEVELS ================= -->
-<section class="py-5 bg-light">
+<section class="py-5 bg-light section-break">
   <div class="container">
     <div class="row g-4">
 
       <div class="col-md-4" data-aos="fade-up">
         <div class="academic-card h-100">
-          <h4>🧸 Daycare</h4>
+          <div class="icon-badge"><i class="bi bi-backpack2"></i></div>
+          <h4>Daycare</h4>
           <p>Safe and nurturing early childhood education.</p>
         </div>
       </div>
 
       <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
         <div class="academic-card h-100">
-          <h4>📘 Elementary</h4>
+          <div class="icon-badge"><i class="bi bi-journal-richtext"></i></div>
+          <h4>Elementary</h4>
           <p>Strong academic foundation in core subjects.</p>
         </div>
       </div>
 
       <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
         <div class="academic-card h-100">
-          <h4>🎓 Junior High</h4>
+          <div class="icon-badge"><i class="bi bi-mortarboard"></i></div>
+          <h4>Junior High</h4>
           <p>Advanced coursework preparing students for senior secondary.</p>
         </div>
       </div>
@@ -65,9 +68,10 @@
 
       <!-- Teacher 1 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in">
-        <div class="teacher-card text-center">
-          <img src="assets/images/teacher1.jpg" 
+        <div class="teacher-card text-center profile-card">
+          <img src="assets/images/properitor.jpeg" 
                class="teacher-img mb-3" alt="">
+          <span class="profile-tag">Faculty</span>
           <h6>Mr. James Doe</h6>
           <p class="teacher-subject">Mathematics</p>
           <a href="mailto:james@dabss.org" class="btn btn-sm btn-outline-danger">
@@ -78,9 +82,10 @@
 
       <!-- Teacher 2 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
-        <div class="teacher-card text-center">
-          <img src="assets/images/teacher2.jpg" 
+        <div class="teacher-card text-center profile-card">
+          <img src="assets/images/slide3.jpeg" 
                class="teacher-img mb-3" alt="">
+          <span class="profile-tag">Faculty</span>
           <h6>Mrs. Sarah Smith</h6>
           <p class="teacher-subject">English</p>
           <a href="mailto:sarah@dabss.org" class="btn btn-sm btn-outline-danger">
@@ -91,9 +96,10 @@
 
       <!-- Teacher 3 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
-        <div class="teacher-card text-center">
-          <img src="assets/images/teacher3.jpg" 
+        <div class="teacher-card text-center profile-card">
+          <img src="assets/images/slide4.jpeg" 
                class="teacher-img mb-3" alt="">
+          <span class="profile-tag">Faculty</span>
           <h6>Mr. Peter Johnson</h6>
           <p class="teacher-subject">Science</p>
           <a href="mailto:peter@dabss.org" class="btn btn-sm btn-outline-danger">
@@ -104,9 +110,10 @@
 
       <!-- Teacher 4 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
-        <div class="teacher-card text-center">
-          <img src="assets/images/teacher4.jpg" 
+        <div class="teacher-card text-center profile-card">
+          <img src="assets/images/slide5.jpeg" 
                class="teacher-img mb-3" alt="">
+          <span class="profile-tag">Faculty</span>
           <h6>Mrs. Grace Brown</h6>
           <p class="teacher-subject">Social Studies</p>
           <a href="mailto:grace@dabss.org" class="btn btn-sm btn-outline-danger">
@@ -139,19 +146,19 @@
 </section>
 
 <!-- ================= FACILITIES ================= -->
-<section class="py-5 bg-light">
+<section class="py-5 bg-light section-break">
   <div class="container text-center">
     <h2 class="section-title mb-4">Academic Facilities</h2>
     <div class="row g-4">
-      <div class="col-md-4"><div class="academic-card">📚 Library</div></div>
-      <div class="col-md-4"><div class="academic-card">💻 Computer Lab</div></div>
-      <div class="col-md-4"><div class="academic-card">🔬 Science Lab</div></div>
+      <div class="col-md-4"><div class="academic-card"><div class="icon-badge"><i class="bi bi-book"></i></div>Library</div></div>
+      <div class="col-md-4"><div class="academic-card"><div class="icon-badge"><i class="bi bi-laptop"></i></div>Computer Lab</div></div>
+      <div class="col-md-4"><div class="academic-card"><div class="icon-badge"><i class="bi bi-beaker"></i></div>Science Lab</div></div>
     </div>
   </div>
 </section>
 
 <!-- ================= ACHIEVEMENTS ================= -->
-<section class="py-5 text-light" style="background:#7B1E1E;">
+<section class="py-5 text-light mission-vision">
   <div class="container text-center">
     <h2 class="mb-4">Academic Achievements</h2>
     <p class="lead">
@@ -166,7 +173,7 @@
   <div class="container">
     <h2 class="section-title text-center mb-4">Academic Calendar (2025–2026)</h2>
 
-    <div class="table-responsive">
+    <div class="table-responsive section-glass p-2">
       <table class="table table-bordered text-center">
         <thead class="table-danger">
           <tr>
@@ -299,7 +306,7 @@
 </section>
 
 <!-- ================= CTA ================= -->
-<section class="py-5 text-center text-light" style="background:#7B1E1E;">
+<section class="py-5 text-center text-light about-cta">
   <div class="container">
     <h2>Ready to Join DABSS?</h2>
     <p class="mb-4">Enroll today and experience academic excellence.</p>
