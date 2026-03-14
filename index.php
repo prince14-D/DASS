@@ -16,7 +16,7 @@
             <!-- Slide 1 -->
             <div class="carousel-item active">
                 <div class="overlay"></div>
-                <img src="/DASS/assets/images/logo.png" class="d-block w-100 slider-img" alt="Slide 1">
+                <img src="/assets/images/logo.png" class="d-block w-100 slider-img" alt="Slide 1">
                 <div class="carousel-caption" data-aos="fade-up">
                     <h1 class="fw-bold">Welcome to DABSS</h1>
                     <p>Application of Knowledge is Power</p>
@@ -27,7 +27,7 @@
             <!-- Slide 2 -->
             <div class="carousel-item">
                 <div class="overlay"></div>
-                <img src="/DASS/assets/images/slide2.jpeg" class="d-block w-100 slider-img" alt="Slide 2">
+                <img src="/assets/images/slide2.jpeg" class="d-block w-100 slider-img" alt="Slide 2">
                 <div class="carousel-caption" data-aos="fade-up">
                     <h1 class="fw-bold">Quality Education</h1>
                     <p>Building Future Leaders</p>
@@ -38,7 +38,7 @@
             <!-- Slide 3 -->
             <div class="carousel-item">
                 <div class="overlay"></div>
-                <img src="/DASS/assets/images/slide3.jpeg" class="d-block w-100 slider-img" alt="Slide 3">
+                <img src="/assets/images/slide3.jpeg" class="d-block w-100 slider-img" alt="Slide 3">
                 <div class="carousel-caption" data-aos="fade-up">
                     <h1 class="fw-bold">Enroll Today</h1>
                     <p>Academic Year 2025–2026</p>
@@ -122,7 +122,7 @@
 
       <!-- Proprietor Image -->
       <div class="col-md-5 text-center mb-4 mb-md-0">
-        <img src="/DASS/assets/images/properitor.jpeg" 
+        <img src="/assets/images/properitor.jpeg" 
              class="img-fluid rounded shadow proprietor-img" 
              alt="School Proprietor">
 
@@ -429,42 +429,42 @@
 
       <div class="col-md-4 col-6">
         <div class="gallery-item">
-          <img src="/DASS/assets/images/slide1.png" 
+          <img src="/assets/images/slide1.png" 
                class="img-fluid gallery-img" alt="School Activity">
         </div>
       </div>
 
       <div class="col-md-4 col-6">
         <div class="gallery-item">
-          <img src="/DASS/assets/images/slide2.jpeg" 
+          <img src="/assets/images/slide2.jpeg" 
                class="img-fluid gallery-img" alt="Classroom">
         </div>
       </div>
 
       <div class="col-md-4 col-6">
         <div class="gallery-item">
-          <img src="/DASS/assets/images/slide3.jpeg" 
+          <img src="/assets/images/slide3.jpeg" 
                class="img-fluid gallery-img" alt="Students">
         </div>
       </div>
 
       <div class="col-md-4 col-6">
         <div class="gallery-item">
-          <img src="/DASS/assets/images/slide4.jpeg" 
+          <img src="/assets/images/slide4.jpeg" 
                class="img-fluid gallery-img" alt="School Event">
         </div>
       </div>
 
       <div class="col-md-4 col-6">
         <div class="gallery-item">
-          <img src="/DASS/assets/images/slide5.jpeg" 
+          <img src="/assets/images/slide5.jpeg" 
                class="img-fluid gallery-img" alt="Learning">
         </div>
       </div>
 
       <div class="col-md-4 col-6">
         <div class="gallery-item">
-          <img src="/DASS/assets/images/slide2.jpeg" 
+          <img src="/assets/images/slide2.jpeg" 
                class="img-fluid gallery-img" alt="Campus">
         </div>
       </div>

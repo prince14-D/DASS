@@ -6,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#7B1E1E">
 
-    <link rel="icon" type="image/svg+xml" href="/DASS/assets/images/favicon.svg">
-    <link rel="icon" type="image/png" href="/DASS/assets/images/logo.png">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+    <link rel="icon" type="image/png" href="/assets/images/logo.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,24 +18,18 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="/DASS/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 </head>
 <body>
 
-<!-- Top Bar -->
-<div class="top-bar text-white py-2">
-    <div class="container d-flex justify-content-between">
-        <span>120 Camp Johnson Road</span>
-        <span>077741086 / 0886687570</span>
-    </div>
-</div>
+
 
 <!-- Navbar -->
 <nav class="navbar navbar-expand-lg navbar-dark main-navbar sticky-top">
     <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="index.php">
-            <img src="/DASS/assets/images/logo.png" width="50" class="me-2">
+            <img src="/assets/images/logo.png" width="50" class="me-2">
             <strong>DABSS</strong>
         </a>
 
@@ -53,7 +47,7 @@
                 <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
             </ul>
 
-            <a href="https://portal.yourschool.com" target="_blank" class="btn btn-gold ms-3">
+            <a href="https://portal.bindahschoolsystem.com/" target="_blank" rel="noopener noreferrer" class="btn btn-gold ms-3">
                 E-Portal
             </a>
         </div>

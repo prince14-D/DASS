@@ -15,7 +15,7 @@
     <div class="row align-items-center">
 
       <div class="col-lg-6 mb-4">
-        <img src="assets/images/logo.png" 
+        <img src="/assets/images/logo.png" 
              class="img-fluid rounded shadow" 
              alt="DABSS Campus">
       </div>
@@ -127,7 +127,7 @@
 
     <div class="row justify-content-center">
       <div class="col-md-4">
-        <img src="assets/images/properitor.jpeg" 
+        <img src="/assets/images/properitor.jpeg" 
              class="img-fluid rounded shadow mb-3 leadership-img">
         <h5>Mr. Daniel Alex Bindah</h5>
         <p class="text-muted">Proprietor</p>
@@ -153,7 +153,7 @@
       <!-- Member 1 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in">
         <div class="board-card text-center">
-          <img src="assets/images/properitor.jpeg" 
+          <img src="/assets/images/properitor.jpeg" 
                class="img-fluid board-img mb-3" alt="">
           <span class="profile-tag">Leadership</span>
           <h6>Mr. John Doe</h6>
@@ -165,7 +165,7 @@
       <!-- Member 2 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
         <div class="board-card text-center">
-          <img src="assets/images/properitor.jpeg" 
+          <img src="/assets/images/properitor.jpeg" 
                class="img-fluid board-img mb-3" alt="">
           <span class="profile-tag">Governance</span>
           <h6>Mrs. Sarah Doe</h6>
@@ -177,7 +177,7 @@
       <!-- Member 3 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
         <div class="board-card text-center">
-          <img src="assets/images/properitor.jpeg" 
+          <img src="/assets/images/properitor.jpeg" 
                class="img-fluid board-img mb-3" alt="">
           <span class="profile-tag">Operations</span>
           <h6>Mr. Michael Smith</h6>
@@ -189,7 +189,7 @@
       <!-- Member 4 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
         <div class="board-card text-center">
-          <img src="assets/images/properitor.jpeg" 
+          <img src="/assets/images/properitor.jpeg" 
                class="img-fluid board-img mb-3" alt="">
           <span class="profile-tag">Finance</span>
           <h6>Mrs. Grace Johnson</h6>

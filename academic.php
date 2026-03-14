@@ -69,7 +69,7 @@
       <!-- Teacher 1 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in">
         <div class="teacher-card text-center profile-card">
-          <img src="assets/images/properitor.jpeg" 
+          <img src="/assets/images/properitor.jpeg" 
                class="teacher-img mb-3" alt="">
           <span class="profile-tag">Faculty</span>
           <h6>Mr. James Doe</h6>
@@ -83,7 +83,7 @@
       <!-- Teacher 2 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
         <div class="teacher-card text-center profile-card">
-          <img src="assets/images/slide3.jpeg" 
+          <img src="/assets/images/slide3.jpeg" 
                class="teacher-img mb-3" alt="">
           <span class="profile-tag">Faculty</span>
           <h6>Mrs. Sarah Smith</h6>
@@ -97,7 +97,7 @@
       <!-- Teacher 3 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
         <div class="teacher-card text-center profile-card">
-          <img src="assets/images/slide4.jpeg" 
+          <img src="/assets/images/slide4.jpeg" 
                class="teacher-img mb-3" alt="">
           <span class="profile-tag">Faculty</span>
           <h6>Mr. Peter Johnson</h6>
@@ -111,7 +111,7 @@
       <!-- Teacher 4 -->
       <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
         <div class="teacher-card text-center profile-card">
-          <img src="assets/images/slide5.jpeg" 
+          <img src="/assets/images/slide5.jpeg" 
                class="teacher-img mb-3" alt="">
           <span class="profile-tag">Faculty</span>
           <h6>Mrs. Grace Brown</h6>

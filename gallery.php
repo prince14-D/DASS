@@ -47,39 +47,39 @@
       <!-- EVENT -->
       <div class="col-md-4 col-6 gallery-item" data-category="events">
         <div class="gallery-box">
-          <img src="assets/images/slide4.jpeg" class="img-fluid" alt="Students at a school event">
+          <img src="/assets/images/slide4.jpeg" class="img-fluid" alt="Students at a school event">
         </div>
       </div>
 
       <!-- CLASSROOM -->
       <div class="col-md-4 col-6 gallery-item" data-category="classroom">
         <div class="gallery-box">
-          <img src="assets/images/slide3.jpeg" class="img-fluid" alt="Classroom learning session">
+          <img src="/assets/images/slide3.jpeg" class="img-fluid" alt="Classroom learning session">
         </div>
       </div>
 
       <!-- SPORTS -->
       <div class="col-md-4 col-6 gallery-item" data-category="sports">
         <div class="gallery-box">
-          <img src="assets/images/slide2.jpeg" class="img-fluid" alt="Sports activity at DABSS">
+          <img src="/assets/images/slide2.jpeg" class="img-fluid" alt="Sports activity at DABSS">
         </div>
       </div>
 
       <div class="col-md-4 col-6 gallery-item" data-category="events">
         <div class="gallery-box">
-          <img src="assets/images/slide5.jpeg" class="img-fluid" alt="School cultural event">
+          <img src="/assets/images/slide5.jpeg" class="img-fluid" alt="School cultural event">
         </div>
       </div>
 
       <div class="col-md-4 col-6 gallery-item" data-category="classroom">
         <div class="gallery-box">
-          <img src="assets/images/slide1.png" class="img-fluid" alt="Students engaged in classwork">
+          <img src="/assets/images/slide1.png" class="img-fluid" alt="Students engaged in classwork">
         </div>
       </div>
 
       <div class="col-md-4 col-6 gallery-item" data-category="sports">
         <div class="gallery-box">
-          <img src="assets/images/logo.png" class="img-fluid" alt="DABSS school emblem">
+          <img src="/assets/images/logo.png" class="img-fluid" alt="DABSS school emblem">
         </div>
       </div>
 

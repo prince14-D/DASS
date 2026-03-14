@@ -1002,3 +1002,197 @@ h6,
 .teacher-card h6 {
     margin-bottom: 4px;
 }
+
+/* Responsive refinement pass */
+@media (max-width: 991.98px) {
+    .navbar-brand img {
+        width: 42px;
+        height: 42px;
+        object-fit: contain;
+    }
+
+    .navbar-collapse {
+        margin-top: 12px;
+        padding: 14px;
+        border-radius: 14px;
+        background: rgba(84, 16, 16, 0.92);
+        border: 1px solid rgba(212, 175, 55, 0.22);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.24);
+    }
+
+    .navbar .nav-link {
+        padding: 10px 12px;
+        border-radius: 10px;
+    }
+
+    .navbar .nav-link::after {
+        display: none;
+    }
+
+    .navbar .btn-gold {
+        margin-left: 0 !important;
+        margin-top: 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .slider-img {
+        height: 70vh;
+    }
+
+    .carousel-caption {
+        bottom: 18%;
+    }
+
+    .carousel-caption h1 {
+        font-size: clamp(1.6rem, 5.8vw, 2.3rem);
+    }
+
+    .carousel-caption p {
+        font-size: clamp(0.95rem, 3.1vw, 1.2rem);
+    }
+
+    .page-banner {
+        min-height: 42vh;
+        height: auto;
+        padding: 68px 0;
+    }
+
+    .stat-card,
+    .why-card,
+    .value-card,
+    .academic-card,
+    .teacher-card,
+    .board-card,
+    .performance-card,
+    .quick-card,
+    .gallery-stat,
+    .info-card,
+    .form-shell {
+        padding: 20px;
+    }
+
+    .section-title {
+        font-size: clamp(1.5rem, 4vw, 2rem);
+    }
+
+    .table-responsive {
+        border-radius: 12px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .py-5 {
+        padding-top: 3rem !important;
+        padding-bottom: 3rem !important;
+    }
+
+    .slider-img {
+        height: 62vh;
+    }
+
+    .carousel-caption {
+        right: 8%;
+        left: 8%;
+        bottom: 15%;
+    }
+
+    .carousel-caption .btn {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .countdown {
+        gap: 0.6rem !important;
+    }
+
+    .countdown .time-box {
+        min-width: 64px;
+        padding: 10px 12px;
+    }
+
+    .time-box h3 {
+        font-size: 1.2rem;
+    }
+
+    .gallery-img,
+    .gallery-box img {
+        height: 170px;
+    }
+
+    .icon-badge {
+        width: 54px;
+        height: 54px;
+        font-size: 1.45rem;
+        margin-bottom: 10px;
+    }
+
+    .teacher-img,
+    .board-img {
+        width: 110px;
+        height: 110px;
+    }
+
+    .form-shell,
+    .contact-form,
+    .admission-form {
+        padding: 18px !important;
+    }
+
+    .contact-float {
+        right: 16px;
+        bottom: 16px;
+    }
+
+    .contact-toggle {
+        width: 54px;
+        height: 54px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .slider-img {
+        height: 56vh;
+    }
+
+    .carousel-caption {
+        bottom: 12%;
+    }
+
+    .carousel-caption h1 {
+        font-size: 1.35rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.92rem;
+        margin-bottom: 0.65rem;
+    }
+
+    .page-banner {
+        min-height: 36vh;
+        padding: 56px 0;
+    }
+
+    .page-banner h1,
+    .display-4 {
+        font-size: 1.85rem !important;
+    }
+
+    .section-title::after {
+        width: 46px;
+    }
+
+    .gallery-item,
+    .gallery-box {
+        border-radius: 12px;
+    }
+
+    .table {
+        font-size: 0.88rem;
+    }
+}
